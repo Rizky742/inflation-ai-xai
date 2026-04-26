@@ -5,3 +5,6 @@ scikit-learn
 xgboost
 shap
 matplotlib
+requests
+beautifulsoup4
+lxml
